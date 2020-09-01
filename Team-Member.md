@@ -1,5 +1,3 @@
-# TeamMember
-
 The `TeamMember` class represents a user that may contribute to a `Taskframe`. TeamMembers may have different roles:
 * `"worker"`: may only submit answers to tasks
 * `"reviewer"`: may review answers from workers (and also submit answers themselves)
