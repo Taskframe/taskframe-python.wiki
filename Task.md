@@ -1,0 +1,1 @@
+A lower-level class representing an individual `Task` of a given `Taskframe`
