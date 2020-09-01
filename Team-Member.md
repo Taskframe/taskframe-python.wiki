@@ -5,19 +5,22 @@ The `TeamMember` class represents a user that may contribute to a `Taskframe`. T
 
 ## List
 List all team members of a given `Taskframe`. The list is paginated. This is a classmethod.
-### Signature:
+
+**Signature:**
 ```
 @classmethod
 def list(cls, taskframe_id=None, offset=0, limit=25):
 ```
-#### Parameters:
+**Parameters:**
 * taskframe_id
 * offset
 * limit
-#### Return value:
+
+**Return:**
+
 List of `TeamMember` instances.
 
-### Example:
+**Example:**
 ```
 TeamMember.list(taskframe_id="XXXXXX")
 ```
