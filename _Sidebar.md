@@ -1,8 +1,8 @@
   * [Home](./Home)
   * [Task](./Task)
-  * Taskframe
-    * [Adding Datasets](./Taskframe%3A-Adding-Datasets)
+  * [The Taskframe Class](./The-Taskframe-Class)
     * [Basics](./Taskframe%3A-Basics)
+    * [Adding Datasets](./Taskframe%3A-Adding-Datasets)
     * [Exporting Labels](./Taskframe%3A-Exporting-Labels)
   * [Team Member](./Team-Member)
 
