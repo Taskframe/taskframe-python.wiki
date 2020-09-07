@@ -4,3 +4,6 @@ The library and platform are built around a central class called `Taskframe`. a 
 
 * **`task_type`**: the type of annotation to perform, including `classification`, `bounding_box`, etc.
 
+The `Taskframe` class exposes higher-order methods and tools to make it super easy to perform common operations such as previewing, loading data, configuring the team, etc. 
+
+If you want to dig deeper, the library also exposes lower-level classes (such as `Task` or `TeamMember`) for finer control.
