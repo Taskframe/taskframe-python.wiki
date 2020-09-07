@@ -7,7 +7,9 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "The-Taskframe-Class.md",
+      "Low-Level-Classes.md"
     ]
   },
   "separator": ":-",
