@@ -19,10 +19,12 @@ https://github.com/Taskframe/taskframe-python/blob/development/docs/Demo.ipynb
 
 ## Documentation
   * [Home](./Home)
-  * Taskframe
-    * [Basics](./Taskframe%3A-Basics)
-    * [Adding Datasets](./Taskframe%3A-Adding-Datasets)
-    * [Exporting Labels](./Taskframe%3A-Exporting-Labels)
-  * Low-level classes
-    * [Team Member](./Team-Member)
-    * [Task](./Task)
+  * [Getting Started Tutorial](./Getting-Started-Tutorial)
+  * [The Taskframe Class](./The-Taskframe-Class)
+    * [Task Types](./The-Taskframe-Class%3A-Task-Types)
+    * [Creating & Retrieving a Taskframe](./The-Taskframe-Class%3A-Creating-&-Retrieving-a-Taskframe)
+    * [Adding Datasets](./The-Taskframe-Class%3A-Adding-Datasets)
+    * [Exporting Labels](./The-Taskframe-Class%3A-Exporting-Labels)
+  * [Low Level Classes](./Low-Level-Classes)
+    * [Task](./Low-Level-Classes%3A-Task)
+    * [Team Member](./Low-Level-Classes%3A-Team-Member)
