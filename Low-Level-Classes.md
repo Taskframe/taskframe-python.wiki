@@ -1,4 +1,4 @@
 Lower-level classes allow fine control of your project
 
-* Task
-* TeamMember
+* [TeamMember](./Low-Level-Classes:-Team-Member)
+* [Task](./Low-Level-Classes:-Task)
