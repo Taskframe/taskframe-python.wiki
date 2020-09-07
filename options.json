@@ -8,8 +8,13 @@
     "exclude": [],
     "order": [
       "Home.md",
+      "Getting-Started-Tutorial.md",
       "The-Taskframe-Class.md",
-      "Low-Level-Classes.md"
+      "The-Taskframe-Class:-Task-Types.md",
+      "The-Taskframe-Class:-Creating-&-Retrieving-a-Taskframe.md",
+      "The-Taskframe-Class:-Adding-Datasets.md",
+      "The-Taskframe-Class:-Exporting-Labels.md",
+      "Low Level Classes.md"
     ]
   },
   "separator": ":-",

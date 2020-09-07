@@ -12,7 +12,7 @@ Taskframe  was designed with the following goals in mind:
 * **Easy Collaboration** to distribute annotation tasks to team members, perform reviews, provide feedback, etc.
 * **Easy Customization** to adapt to any annotation task and create complex requirements.
 
-## Quick Start Guide
+## Getting Started Tutorial
 The following Jupyter Notebook will guide you through the key concepts and features so you can get started as fast as possible:
 
 https://github.com/Taskframe/taskframe-python/blob/development/docs/Demo.ipynb
