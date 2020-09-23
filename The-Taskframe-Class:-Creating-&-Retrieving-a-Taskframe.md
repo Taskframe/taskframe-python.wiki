@@ -78,11 +78,11 @@ def create(
     output_schema_url="",
     ui_schema=None,
     ui_schema_url="",
-    instruction="",
-    instruction_details="",
+    instructions="",
     name="",
     review=True,
     redundancy=1,
+    callback_url="",
     **kwargs,
 ):
 ```
@@ -109,11 +109,11 @@ def create(
   * `custom`: Custom task based on a JSON Schema, Extra parameters:
     * `output_schema`: a valid JSON Schema
   * `name`: the name that will appear in the platform list views (optional)
-  * `instruction`: 1 line instruction that appears on top of the worker interface
-  * `instruction_detail`: Free HTML section that will appear at the bottom of the worker interface. Allows safe HTML tags (`p`, `img`, etc.)
+  * `instructions`: Free HTML section that will appear at the bottom of the worker interface. Allows safe HTML tags (`p`, `img`, etc.)
   * `id`: if you have already created your Taskframe you can simply create a Taskframe instance with the id, then call methods described below to fetch results, etc.
   * `redundancy`: Number of distinct workers who will perform each task
   * `review`: If True, each task will have to be verified by a reviewer
+  * `callback_url`: A webhook callback url. As soon as a task is finished, the result will be posted to this URL.
 
 **Returns:**
 
@@ -141,11 +141,11 @@ def update(
 * output_schema_url: 
 * ui_schema: 
 * ui_schema_url: 
-* instruction: 
-* instruction_details: 
+* instructions:
 * name: 
 * review: 
 * redundancy: 
+* callback_url:
 
 Note that you can't update the `data_type` or `task_type` once the Taskframe is created.
 
