@@ -14,13 +14,13 @@ TeamMember.list(taskframe_id="XXXXXX")
 team_member = TeamMember.retrieve(id=1234, taskframe_id="XXXXXX")
 
 # create a team member:
-team_member = TeamMember.create(taskframe_id="XXXXXX", email="john@company.com", role="Worker")
+team_member = TeamMember.create(taskframe_id="XXXXXX", email="john@company.com", role="worker")
 
 # update a team member:
-team_member = TeamMember.update(id=1234, taskframe_id="XXXXXX", role="Reviewer", status="inactive")
+team_member = TeamMember.update(id=1234, taskframe_id="XXXXXX", role="reviewer", status="inactive")
 
 # submit local changes of a TeamMember instance (ie. create or update):
-team_member= TeamMember(taskframe_id="XXXXXX", role="Reviewer", email="samthereviewer@company.com")
+team_member= TeamMember(taskframe_id="XXXXXX", role="reviewer", email="samthereviewer@company.com")
 team_member.submit()
 ```
 
@@ -88,7 +88,7 @@ def create(cls, taskframe_id=None, email=None, role=None, status="active"):
 
 **Example:**
 ```python
-team_member = TeamMember.create(taskframe_id="XXXXXX", email="john@company.com", role="Worker")
+team_member = TeamMember.create(taskframe_id="XXXXXX", email="john@company.com", role="worker")
 ```
 
 ## Update
@@ -113,7 +113,7 @@ def update(cls, id, taskframe_id=None, role=None, status=None):
 
 **Example:**
 ```python
-team_member = TeamMember.update(id=1234, taskframe_id="XXXXXX", role="Reviewer", status="inactive")
+team_member = TeamMember.update(id=1234, taskframe_id="XXXXXX", role="reviewer", status="inactive")
 ```
 
 ## Submit
@@ -129,6 +129,6 @@ def submit(self):
 
 **Example:**
 ```python
-team_member= TeamMember(taskframe_id="XXXXXX", role="Reviewer", email="samthereviewer@company.com")
+team_member= TeamMember(taskframe_id="XXXXXX", role="reviewer", email="samthereviewer@company.com")
 team_member.submit()
 ```
