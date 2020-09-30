@@ -42,7 +42,7 @@ def add_dataset_from_list(
 * `items`: a list of items that will be annotated. items may be file paths, urls, or raw data (see below)
 * `input_type` (optional): the type of items : `file`, `url`, `data`. If not provided it will be inferred.
 * `custom_ids` (optional): list of unique item ids. length should match `items`
-* `labels` (optional): list of ground truth labels of your items (already known). length should match `items`. Items that already have a label will be treated as training data, those with a `None` value will have to be annotated by workers.
+* `labels` (optional): list of initial labels of your items, that will be used to initialize the annotation form. This is useful for example when you already have a Machine learning model that may generate baseline labels and you want workers to correct them. The length of the `labels`list should match `items` (fill with `None` values if necessary).
 
 **Returns**: None
 
@@ -101,7 +101,7 @@ add_dataset_from_csv(
 * `input_type: the type of items : `file`, `url`, `data`. If not provided it will be inferred.
 * `base_path`: if you are passing relative file paths, you may pass this `base_path` that will be prepended to each file's path;
 * `custom_id_column`: the column containing unique item ids.
-* `label_column`: column containing ground truth labels of your items
+* `label_column`: column containing initial labels for your items
 
 **Returns**: None
 
@@ -133,7 +133,7 @@ add_dataset_from_dataframe(
 * `input_type: the type of items : `file`, `url`, `data`. If not provided it will be inferred.
 * `base_path`: if you are passing relative file paths, you may pass this `base_path` that will be prepended to each file's path;
 * `custom_id_column`: the column containing unique item ids.
-* `label_column`: column containing ground truth labels of your items
+* `label_column`: column containing initial labels of your items
 
 **Returns**: None
 
