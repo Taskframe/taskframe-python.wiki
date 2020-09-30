@@ -20,17 +20,70 @@ For transcription, text entry, sequence-to-sequence, etc. The annotator will hav
 
 **data_types** : All
 
-## `bounding_box`, `polygon`, `point`
-For image annotations.
+## `bounding_box`
+An image annotation task where accepted regions are rectangular.
 
 **parameters:**
 
-* `image_classes`: list of image level class options (single choice)
-* `image_tags`: list of image level tags options (multi choices)
-* `region_classes`: list of region level class options (single choice)
-* `region_tags`: list of region level class options (multi choices)
+* `classes`: list of region-level class options (single choice)
+* `tags`: list of region-level class options (multi choices)
+* `global_classes`: list of image-level class options (single choice)
+* `global_tags`: list of image-level tags options (multi choices)
+
+
+**label format:**
+
+JSON object with the following properties:
+
+* `class`: image-level class
+* `tags`: image-level list of tags
+* `regions`: list of objects with the following properties:
+  * `xmin`, `ymin`, `xmax`, `ymax`: coordinates between 0 and 1 (as a percentage of width and height)
+  * `type`: "box"
+  * `class`: region-level class
+  * `tags`: region-level list of tags
 
 **data_types:** `image`
+
+## `polygon`
+An image annotation task where accepted regions are polygons.
+
+**parameters:**
+
+* `classes`: list of region-level class options (single choice)
+* `tags`: list of region-level class options (multi choices)
+* `global_classes`: list of image-level class options (single choice)
+* `global_tags`: list of image-level tags options (multi choices)
+
+
+**data_types:** `image`
+
+## `point`
+An image annotation task where accepted regions are points.
+
+**parameters:**
+
+* `classes`: list of region-level class options (single choice)
+* `tags`: list of region-level class options (multi choices)
+* `global_classes`: list of image-level class options (single choice)
+* `global_tags`: list of image-level tags options (multi choices)
+
+
+**data_types:** `image`
+
+## `image_annotation`
+An image annotation task where accepted regions are of possibly different shapes. 
+
+**parameters:**
+* `region_types`: the accepted region shapes (default to all)
+* `classes`: list of region-level class options (single choice)
+* `tags`: list of region-level class options (multi choices)
+* `global_classes`: list of image-level class options (single choice)
+* `global_tags`: list of image-level tags options (multi choices)
+
+
+**data_types:** `image`
+
 
 ## `ner`
 
