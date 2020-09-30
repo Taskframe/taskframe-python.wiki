@@ -95,10 +95,10 @@ def create(
     * `tags`: list of tag options (multi choices)
   * `text`: for transcription, text entry, sequence-to-sequence, etc. The annotator will have to fill a free text area.
   * `bounding_box`, `polygon`, `point`: for image annotations. Extra parameters:
-    * `image_classes`: list of image level class options (single choice)
-    * `image_tags`: list of image level tags options (multi choices)
-    * `region_classes`: list of region level class options (single choice)
-    * `region_tags`: list of region level class options (multi choices)
+    * `classes`: list of region-level class options (single choice)
+    * `tags`: list of region-level class options (multi choices)
+    * `global_classes`: list of image-level class options (single choice)
+    * `global_tags`: list of image-level tags options (multi choices)
   * `ner`: Named Entity Recognition (for `text` data). Extra parameters:
     * `classes`: list of class options (single choice)
   * `audio_annotation`: Regions annotations (for `audio` data). Extra parameters:
